@@ -1,8 +1,8 @@
-# Build
+## Build
 
 Just do `./gradlew build` and everything should build just fine!
 
-# Use inside a mod (Unavailable)
+## Use inside a mod (Unavailable)
 
 You can look at the [SpruceUI test mod] for examples of use.
 
@@ -45,6 +45,8 @@ dependencies {
     implementation fg.deobf("maven.modrinth:spruceui-forge:${project.spruceui_version}")
 }
 ```
+
+**Note: ForgeGradle will require players to download this Mod on their own after the build.**
 
 ### gradle.properties
 And this to your `gradle.properties`(MC 1.19.x):
