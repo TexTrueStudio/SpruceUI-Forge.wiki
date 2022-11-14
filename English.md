@@ -45,17 +45,6 @@ dependencies {
     implementation fg.deobf("maven.modrinth:spruceui-forge:${project.spruceui_version}")
 }
 ```
-### ForgeGradle Jar-in-Jar
-Add the following to `build.gradle`(Not written):
-
-```groovy
-jarJar.enable()
-jarJar.fromRuntimeConfiguration()
-
-```
-
-
-You can look [this](https://github.com/MinecraftForge/ForgeGradle/wiki/Dependencies#jar-in-jar).
 
 ### gradle.properties
 And this to your `gradle.properties`(MC 1.19.x):
