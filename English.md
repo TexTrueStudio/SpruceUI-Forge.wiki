@@ -14,17 +14,10 @@ Add this to your `build.gradle` in addition of the base Forge mod `build.gradle`
 
 ```groovy
 repositories {
-    mavenLocal()
-    maven {
-        name = "Modrinth"
-        url = "https://api.modrinth.com/maven"
-        content {
-            includeGroup "maven.modrinth"
-        }
-    }
+    maven { url = "https://api.modrinth.com/maven" }
 }
 dependencies {
-    modImplementation include("maven.modrinth:spruceui-forge:${project.spruceui_version}")
+     include(modImplementation("maven.modrinth:spruceui-forge:${project.spruceui_version}"))
 }
 ```
 
@@ -32,21 +25,13 @@ dependencies {
 
 ```groovy
 repositories {
-    mavenLocal()
-    maven {
-        name = "Modrinth"
-        url = "https://api.modrinth.com/maven"
-        content {
-            includeGroup "maven.modrinth"
-        }
-    }
+    maven { url = "https://api.modrinth.com/maven" }
 }
 dependencies {
     implementation fg.deobf("maven.modrinth:spruceui-forge:${project.spruceui_version}")
+    include ("maven.modrinth:spruceui-forge:${project.spruceui_version}")
 }
 ```
-
-**Note: ForgeGradle will require players to download this Mod on their own after the build.**
 
 ### gradle.properties
 And this to your `gradle.properties`(MC 1.19.x):
